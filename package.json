@@ -1,0 +1,29 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "This is an api building project using node.js, express.js, and mongodb atlas",
+  "homepage": "https://github.com/addiscodr/intro-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/addiscodr/intro-to-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/addiscodr/intro-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "Esayas F. Gebresilasie (addiscodr@gmail.com)",
+  "type": "module",
+  "main": "api/src/index.js",
+  "scripts": {
+    "start": "node api/src/index.js",
+    "dev": "nodemon api/src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "express": "^4.19.2",
+    "mongoose": "^9.3.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
